@@ -1,0 +1,15 @@
+{
+  "name": "smart-hospital-management-system",
+  "version": "1.0.0",
+  "description": "Smart Hospital Management System (SHMS) — Login, Database, and Role-Based Dashboard Modules with Unit, Integration, and White Box Testing",
+  "main": "src/loginModule.js",
+  "scripts": {
+    "test": "node --no-warnings --test test/*.test.js",
+    "test:unit": "node --no-warnings --test test/unit.test.js",
+    "test:integration": "node --no-warnings --test test/integration.test.js",
+    "test:whitebox": "node --no-warnings --test test/whitebox.test.js",
+    "test:coverage": "node --no-warnings --test --experimental-test-coverage test/*.test.js"
+  },
+  "author": "Gungun Jain (202401100600082)",
+  "license": "MIT"
+}
