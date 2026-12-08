@@ -94,6 +94,7 @@ The software engineering and design process for the Smart Hospital Management Sy
 | **Session 7** | UML Sequence & Activity Diagram Modeling | Interaction & Workflow Modeling | *Upcoming* |
 | **Session 8** | Software Design Principles Report | Coupling, Cohesion & Modularization | *Upcoming* |
 | **Session 9** | System Architecture Design & Design Patterns | Microservices & Layered Architecture | *Upcoming* |
+| **Session 13** | Agile Workflow & Project Management | Product Backlog, Sprint Planning & Scrum Board | [Experiment 13](experiments/Experiment_13_Smart_Hospital_Agile_Workflow_Project_Management.md) |
 
 ## Project Structure
 
